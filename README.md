@@ -23,11 +23,11 @@ A repo (repository) is the project folder, stored on GitHub.
 
 The -I flag runs Python in a safe, isolated mode.
 
-## Going public
-- The repo is private now. The site is not live.
-- The site goes live only after the owner says yes.
-- Then the repo is made public, and GitHub Pages is turned on for the docs folder of the main branch. GitHub Pages is GitHub's free hosting for web pages.
-- Address after going live: https://mboza0324.github.io/business-picks/
+## Live site
+- The site is public at https://mboza0324.github.io/business-picks/
+- GitHub Pages (GitHub's free hosting for web pages) serves the docs folder of the main branch.
+- Every push of a new reviewed week updates the live site within a few minutes.
+- To take the site down, turn off GitHub Pages in the repo settings, or make the repo private again.
 
 ## Rules
 - Only the five weekly picks, with our own notes. TrustMRR does not allow copying listings in bulk.
