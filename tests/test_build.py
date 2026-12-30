@@ -23,9 +23,21 @@ def pick(title):
 
 def current_link(path):
     text = path.read_text(encoding="utf-8")
-    pos = text.index('aria-current="page"')
-    start = text.rfind("<", 0, pos)
-    return text[start:text.index("</a>", pos)]
+    nav_start = text.find("<nav")
+    if nav_start == -1:
+        return ""
+    nav_end = text.find("</nav>", nav_start)
+    if nav_end == -1:
+        return ""
+    nav = text[nav_start:nav_end]
+    pos = nav.find('aria-current="page"')
+    if pos == -1:
+        return ""
+    start = nav.rfind("<", 0, pos)
+    end = nav.find("</a>", pos)
+    if end == -1:
+        return ""
+    return nav[start:end]
 
 
 class MdToHtmlTests(unittest.TestCase):
